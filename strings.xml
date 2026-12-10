@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SOS Intervention</string>
+    <string name="titre_detail">Fiche d\'intervention</string>
+
+    <!-- Écran annuaire -->
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
+    <string name="compteur_experts">%1$d intervenant(s) affiché(s) sur %2$d</string>
+    <string name="desc_icone">Icône de la spécialité</string>
+
+    <!-- Écran détail -->
+    <string name="rang_intervenant">Intervenant n°%1$d sur %2$d</string>
+    <string name="statut_disponible">● Disponible</string>
+    <string name="statut_indisponible">● Indisponible</string>
+    <string name="label_tarif">Tarif horaire</string>
+    <string name="label_telephone">Téléphone</string>
+    <string name="label_email">Email</string>
+    <string name="label_position">Position GPS (latitude , longitude)</string>
+
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_localiser">Localiser</string>
+    <string name="btn_devis">Demander un devis</string>
+
+    <!-- Toasts (aucune application compatible) -->
+    <string name="erreur_appel">Impossible d\'appeler : aucune application de téléphone n\'est installée.</string>
+    <string name="erreur_carte">Impossible de localiser l\'expert : aucune application de cartographie n\'est installée.</string>
+    <string name="erreur_email">Impossible de demander un devis : aucune application de messagerie n\'est installée.</string>
+</resources>

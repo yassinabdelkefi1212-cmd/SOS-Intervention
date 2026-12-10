@@ -1,0 +1,4 @@
+// Fichier build principal - SOS Intervention (Yassin Abdelkefi)
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

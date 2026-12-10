@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout mta3 star wa7ed fel lista : icone | nom + spécialité + tarif | pastille -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp">
+
+    <!-- 1) icone mta3 el spécialité -->
+    <ImageView
+        android:id="@+id/imgIcone"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/fond_icone"
+        android:padding="10dp"
+        android:contentDescription="@string/desc_icone" />
+
+    <!-- 2) el textes -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <!-- nom en gras -->
+        <TextView
+            android:id="@+id/tvNom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/texte_principal" />
+
+        <TextView
+            android:id="@+id/tvSpecialite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/texte_secondaire" />
+
+        <!-- tarif (ex. : 45 DT/h) -->
+        <TextView
+            android:id="@+id/tvTarif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/couleur_tarif" />
+    </LinearLayout>
+
+    <!-- 3) pastille : 5adhra (disponible) wala 7amra (indisponible) -->
+    <View
+        android:id="@+id/vuePastille"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/pastille_verte" />
+
+</LinearLayout>

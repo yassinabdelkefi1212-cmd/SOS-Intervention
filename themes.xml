@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SOSIntervention" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primaire</item>
+        <item name="colorPrimaryVariant">@color/primaire_fonce</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="colorSecondary">@color/orange</item>
+        <item name="colorOnSecondary">@color/blanc</item>
+        <item name="android:statusBarColor">@color/primaire_fonce</item>
+    </style>
+</resources>
